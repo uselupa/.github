@@ -1,19 +1,51 @@
-name: Bug report
-description: Something does not work as described
-labels: [bug]
+name: 🐛 Bug report
+description: Something does not work the way the docs say it should
+labels: [bug, triage]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! 🙏
+        **Security problem?** Stop here and [report it privately](https://github.com/lupa-dev/lupa/security/advisories/new).
   - type: input
     id: version
     attributes: {label: Lupa version, placeholder: "0.25.3"}
     validations: {required: true}
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options: [Java agent, Python agent, Server / web screen, CLI, Spring Boot starter, IntelliJ plugin, Docs, Not sure]
+    validations: {required: true}
   - type: input
     id: runtime
-    attributes: {label: Runtime, placeholder: "Java 21 (Temurin) / Python 3.13, OS"}
+    attributes: {label: Runtime and OS, placeholder: "Java 21 (Temurin) on Ubuntu 24.04 / Python 3.13 on macOS"}
     validations: {required: true}
   - type: textarea
-    id: what
-    attributes: {label: What happened, description: "Command you ran, what you expected, what you saw. Remove any real secrets from output."}
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the demo with ...
+        2. Add a watch on OrderService:17
+        3. ...
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What did you expect, and what happened instead?}
     validations: {required: true}
   - type: textarea
     id: logs
-    attributes: {label: Logs, render: shell}
+    attributes:
+      label: Logs
+      description: Remove any real passwords, tokens or personal data first.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and this is not a duplicate
+          required: true
+        - label: I removed secrets and personal data from what I pasted
+          required: true

@@ -1,11 +1,25 @@
-name: Feature request
-description: Suggest an idea for Lupa
+name: ✨ Feature request
+description: An idea that would make Lupa more useful
 labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: Great ideas start with a real problem. Tell us yours. 💡
   - type: textarea
     id: problem
-    attributes: {label: Problem, description: What are you trying to do, and what gets in the way?}
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+      placeholder: "When I debug a slow request in production, I can't ..."
     validations: {required: true}
   - type: textarea
     id: idea
-    attributes: {label: Proposed solution}
+    attributes: {label: Your idea, description: "How could Lupa solve it? Screens, commands, examples welcome."}
+  - type: textarea
+    id: alternatives
+    attributes: {label: Alternatives you have tried}
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to build it?
+      options: ["Yes, with some guidance", "Maybe", "No, just suggesting"]

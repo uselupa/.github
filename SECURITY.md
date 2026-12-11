@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-dark.svg">
-    <img alt="Lupa" src="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-dark.svg">
+    <img alt="Lupa" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
   </picture>
 </p>
 
@@ -23,7 +23,7 @@
 
 **Please do not open a public issue, discussion or pull request for a security problem.**
 
-👉 [**Report a vulnerability**](https://github.com/lupa-dev/lupa/security/advisories/new)
+👉 [**Report a vulnerability**](https://github.com/uselupa/lupa/security/advisories/new)
 (GitHub private reporting — only the maintainers see it)
 
 Helpful to include:
@@ -159,7 +159,7 @@ report conditional on payment.
 ## ⚖️ No warranty
 
 Lupa is provided "AS IS", without warranties or conditions of any kind, as stated in sections 7
-and 8 of the [Apache License 2.0](https://github.com/lupa-dev/lupa/blob/main/LICENSE). This policy
+and 8 of the [Apache License 2.0](https://github.com/uselupa/lupa/blob/main/LICENSE). This policy
 describes how we handle reports; it is not a promise that Lupa is free of vulnerabilities, and it
 does not create a contract or a service-level agreement.
 

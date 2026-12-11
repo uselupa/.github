@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-dark.svg">
-    <img alt="Lupa" src="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-dark.svg">
+    <img alt="Lupa" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
   </picture>
 </p>
 
@@ -25,8 +25,8 @@
 |---|---|
 | **5 minutes** | ⭐ Star the repo, try the demo, tell us where you got stuck |
 | **30 minutes** | Fix a typo or unclear sentence in the docs, or answer a question in Discussions |
-| **An evening** | Pick a [`good first issue`](https://github.com/lupa-dev/lupa/labels/good%20first%20issue) |
-| **A bigger idea** | Open a [feature request](https://github.com/lupa-dev/lupa/issues/new/choose) first, so we agree on the shape before you build |
+| **An evening** | Pick a [`good first issue`](https://github.com/uselupa/lupa/labels/good%20first%20issue) |
+| **A bigger idea** | Open a [feature request](https://github.com/uselupa/lupa/issues/new/choose) first, so we agree on the shape before you build |
 
 Found a security problem? **Do not open an issue** — see [SECURITY.md](SECURITY.md).
 
@@ -35,7 +35,7 @@ Found a security problem? **Do not open an issue** — see [SECURITY.md](SECURIT
 You need **JDK 17+**, **Maven** and **Python 3.12+**.
 
 ```bash
-git clone https://github.com/lupa-dev/lupa.git && cd lupa
+git clone https://github.com/uselupa/lupa.git && cd lupa
 ./scripts/build.sh        # builds server, agent and demo into build/
 ./scripts/test.sh         # unit tests, Java and Python
 ```
@@ -77,8 +77,8 @@ Run the ones that touch your change. CI runs them all on every pull request.
 
 ## 🔍 Find something to work on
 
-- [`good first issue`](https://github.com/lupa-dev/lupa/labels/good%20first%20issue) — small, well-described, a mentor is around
-- [`help wanted`](https://github.com/lupa-dev/lupa/labels/help%20wanted) — bigger, and we would love a hand
+- [`good first issue`](https://github.com/uselupa/lupa/labels/good%20first%20issue) — small, well-described, a mentor is around
+- [`help wanted`](https://github.com/uselupa/lupa/labels/help%20wanted) — bigger, and we would love a hand
 - Comment on the issue before you start, so two people do not build the same thing.
 
 ## 🛡 The three golden rules
@@ -193,7 +193,7 @@ employment contracts give the employer rights in code you write.
 
 ### Your contribution is licensed under Apache 2.0 (inbound = outbound)
 
-Lupa is licensed under the [Apache License 2.0](https://github.com/lupa-dev/lupa/blob/main/LICENSE),
+Lupa is licensed under the [Apache License 2.0](https://github.com/uselupa/lupa/blob/main/LICENSE),
 and contributions come in under the same license they go out under. Section 5 of the license says:
 
 > Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-dark.svg">
-    <img alt="Lupa" src="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-dark.svg">
+    <img alt="Lupa" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
   </picture>
 </p>
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **To report a problem**, use [**private reporting**](https://github.com/lupa-dev/lupa/security/advisories/new)
+> **To report a problem**, use [**private reporting**](https://github.com/uselupa/lupa/security/advisories/new)
 > and start the title with **`Conduct:`**. Only the maintainers can see it. If your report is about a
 > maintainer, say so in the title — that maintainer will take no part in handling it.
 
@@ -83,7 +83,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement through
-[GitHub private reporting](https://github.com/lupa-dev/lupa/security/advisories/new),
+[GitHub private reporting](https://github.com/uselupa/lupa/security/advisories/new),
 with a title that starts with "Conduct:".
 All complaints will be reviewed and investigated promptly and fairly.
 

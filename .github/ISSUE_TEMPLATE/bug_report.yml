@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time to report this! 🙏
-        **Security problem?** Stop here and [report it privately](https://github.com/lupa-dev/lupa/security/advisories/new).
+        **Security problem?** Stop here and [report it privately](https://github.com/uselupa/lupa/security/advisories/new).
   - type: input
     id: version
     attributes: {label: Lupa version, placeholder: "0.25.3"}

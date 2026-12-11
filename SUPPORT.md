@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-dark.svg">
-    <img alt="Lupa" src="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-dark.svg">
+    <img alt="Lupa" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
   </picture>
 </p>
 
@@ -10,13 +10,13 @@
 
 | I want to… | Go here |
 |---|---|
-| 💬 Ask a question or share an idea | [Discussions](https://github.com/lupa-dev/lupa/discussions) |
-| 🐛 Report a bug | [New bug report](https://github.com/lupa-dev/lupa/issues/new?template=bug_report.yml) |
-| ✨ Request a feature | [New feature request](https://github.com/lupa-dev/lupa/issues/new?template=feature_request.yml) |
-| 🔒 Report a security problem | [Private report](https://github.com/lupa-dev/lupa/security/advisories/new) — never in public |
+| 💬 Ask a question or share an idea | [Discussions](https://github.com/uselupa/lupa/discussions) |
+| 🐛 Report a bug | [New bug report](https://github.com/uselupa/lupa/issues/new?template=bug_report.yml) |
+| ✨ Request a feature | [New feature request](https://github.com/uselupa/lupa/issues/new?template=feature_request.yml) |
+| 🔒 Report a security problem | [Private report](https://github.com/uselupa/lupa/security/advisories/new) — never in public |
 | 🤝 Contribute | [Contributing guide](CONTRIBUTING.md) |
 
-**Before you ask:** search [existing issues](https://github.com/lupa-dev/lupa/issues?q=is%3Aissue) —
+**Before you ask:** search [existing issues](https://github.com/uselupa/lupa/issues?q=is%3Aissue) —
 your answer may already be there. When you ask, include your Lupa version, Java or Python version,
 the command you ran and what you saw.
 
@@ -34,10 +34,10 @@ given on a **best-effort** basis — maintainers and other users answer when the
 
 Lupa is provided **"AS IS", without warranties or conditions of any kind**, express or implied —
 including fitness for a particular purpose. Under sections 7 and 8 of the
-[Apache License 2.0](https://github.com/lupa-dev/lupa/blob/main/LICENSE), you are responsible for
+[Apache License 2.0](https://github.com/uselupa/lupa/blob/main/LICENSE), you are responsible for
 deciding whether Lupa is right for your systems and for the risks of running it, and the
 contributors are not liable for damages arising from its use, to the extent the law allows.
 Lupa runs inside your production programs: test it in a safe environment first, and read the
 [hardening tips](SECURITY.md#-hardening-tips-for-users).
 
-<p align="center"><b>If Lupa saved you a redeploy, a ⭐ on <a href="https://github.com/lupa-dev/lupa">the repo</a> helps others find it.</b></p>
+<p align="center"><b>If Lupa saved you a redeploy, a ⭐ on <a href="https://github.com/uselupa/lupa">the repo</a> helps others find it.</b></p>

@@ -14,5 +14,5 @@
 - [ ] The checks that touch this change pass locally
 - [ ] Docs updated if behaviour, options or output changed
 - [ ] 🛡 **Golden rules:** the host program is never hurt · masked values stay hidden · removing a watch restores the code exactly
-- [ ] ✍️ **DCO:** every commit is signed off (`git commit -s`), and I have the right to submit this work under the [Apache License 2.0](https://github.com/lupa-dev/lupa/blob/main/LICENSE) — see [Legal](https://github.com/lupa-dev/.github/blob/main/CONTRIBUTING.md#%EF%B8%8F-legal)
-- [ ] New dependencies, if any, are named with their license, and the license is on the [allowed list](https://github.com/lupa-dev/.github/blob/main/CONTRIBUTING.md#third-party-code-and-dependencies)
+- [ ] ✍️ **DCO:** every commit is signed off (`git commit -s`), and I have the right to submit this work under the [Apache License 2.0](https://github.com/uselupa/lupa/blob/main/LICENSE) — see [Legal](https://github.com/uselupa/.github/blob/main/CONTRIBUTING.md#%EF%B8%8F-legal)
+- [ ] New dependencies, if any, are named with their license, and the license is on the [allowed list](https://github.com/uselupa/.github/blob/main/CONTRIBUTING.md#third-party-code-and-dependencies)

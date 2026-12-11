@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-dark.svg">
-    <img alt="Lupa" src="https://raw.githubusercontent.com/lupa-dev/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-dark.svg">
+    <img alt="Lupa" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/brand/lupa-wordmark-light.svg" height="48">
   </picture>
 </p>
 
@@ -25,7 +25,7 @@
 | Role | Who | What they do |
 |---|---|---|
 | **Contributor** | Anyone who opens an issue, answers a question, reviews or sends a pull request | Everything in the [contributing guide](CONTRIBUTING.md) |
-| **Maintainer** | People with maintainer (write) access to the repositories of the `lupa-dev` GitHub organisation | Review and merge pull requests, triage issues, handle security and conduct reports, cut releases |
+| **Maintainer** | People with maintainer (write) access to the repositories of the `uselupa` GitHub organisation | Review and merge pull requests, triage issues, handle security and conduct reports, cut releases |
 | **Lead maintainer** | One of the maintainers | Has the final say when the maintainers cannot agree, and manages the project's name, logo and accounts |
 
 Lupa currently has a single lead maintainer. As the project grows, this document will be

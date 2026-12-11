@@ -9,8 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/uselupa/lupa/blob/main/LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-FF6B4A?style=flat-square"></a>
-  <img alt="Java 17 and newer" src="https://img.shields.io/badge/Java-17%2B-1C0F23?style=flat-square">
-  <img alt="Python 3.12 and newer" src="https://img.shields.io/badge/Python-3.12%2B-1C0F23?style=flat-square">
+  <img alt="Any language" src="https://img.shields.io/badge/languages-Java%20%C2%B7%20Python%20%C2%B7%20more%20coming-1C0F23?style=flat-square">
   <img alt="Self-hosted" src="https://img.shields.io/badge/self--hosted-yes-FFC857?style=flat-square">
 </p>
 
@@ -18,13 +17,14 @@
   <a href="https://github.com/uselupa/lupa"><img alt="Lupa showing a run of OrderService line by line, with the value of every variable next to the code" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/img/watch.png" width="900"></a>
 </p>
 
-Lupa adds log points to Java and Python programs while they run. Pick a line, and Lupa shows the
+Lupa adds log points to running programs, in any language. Pick a line, and Lupa shows the
 value of every variable as requests pass through it — no code change, no rebuild, no restart.
 Remove the watch and the code is exactly as it was.
 
 - **Watch a line** and see each run, step by step, with values next to the code
 - **Catch errors in a class**: the variables of every method an exception passes through
 - **Masking** of passwords, tokens and keys by default
+- **Any language**: one language-neutral protocol; agents for Java (17+) and Python (3.12+) today, more on the way
 - **Self-hosted** server and web screen, for one machine or many
 
 <p align="center"><b><a href="https://github.com/uselupa/lupa">→ Get started with Lupa</a></b></p>

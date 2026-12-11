@@ -27,6 +27,10 @@
 </p>
 
 <p align="center">
+  <img alt="lupa login once per machine, then lupa run in front of the command you already use" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/img/quickstart.svg" width="820">
+</p>
+
+<p align="center">
   <a href="https://github.com/uselupa/lupa"><img alt="Lupa showing a run of OrderService line by line, with the value of every variable next to the code" src="https://raw.githubusercontent.com/uselupa/lupa/main/docs/img/watch.png" width="900"></a>
 </p>
 

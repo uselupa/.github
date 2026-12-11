@@ -28,3 +28,13 @@ Remove the watch and the code is exactly as it was.
 - **Self-hosted** server and web screen, for one machine or many
 
 <p align="center"><b><a href="https://github.com/lupa-dev/lupa">→ Get started with Lupa</a></b></p>
+
+---
+
+<p align="center"><sub>
+  <a href="https://github.com/lupa-dev/lupa/blob/main/LICENSE">License (Apache 2.0)</a> ·
+  <a href="https://github.com/lupa-dev/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a> ·
+  <a href="https://github.com/lupa-dev/.github/blob/main/SECURITY.md">Security</a> ·
+  <a href="https://github.com/lupa-dev/.github/blob/main/TRADEMARKS.md">Trademarks</a> ·
+  <a href="https://github.com/lupa-dev/.github/blob/main/GOVERNANCE.md">Governance</a>
+</sub></p>

@@ -20,4 +20,24 @@
 your answer may already be there. When you ask, include your Lupa version, Java or Python version,
 the command you ran and what you saw.
 
+## 🙋 What kind of support this is
+
+Lupa is a volunteer, community-supported open-source project. Help in issues and Discussions is
+given on a **best-effort** basis — maintainers and other users answer when they can.
+
+- The project **does not offer commercial support, paid consulting or service-level agreements
+  (SLAs)**, and nobody can sell them in the project's name.
+- There are **no guaranteed response or fix times** for questions, bugs or feature requests.
+  The goals in the [security policy](SECURITY.md) are the closest thing, and they are goals too.
+
+## ⚖️ No warranty
+
+Lupa is provided **"AS IS", without warranties or conditions of any kind**, express or implied —
+including fitness for a particular purpose. Under sections 7 and 8 of the
+[Apache License 2.0](https://github.com/lupa-dev/lupa/blob/main/LICENSE), you are responsible for
+deciding whether Lupa is right for your systems and for the risks of running it, and the
+contributors are not liable for damages arising from its use, to the extent the law allows.
+Lupa runs inside your production programs: test it in a safe environment first, and read the
+[hardening tips](SECURITY.md#-hardening-tips-for-users).
+
 <p align="center"><b>If Lupa saved you a redeploy, a ⭐ on <a href="https://github.com/lupa-dev/lupa">the repo</a> helps others find it.</b></p>

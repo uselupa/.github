@@ -207,8 +207,7 @@ different or extra terms cannot be accepted.
 ### Code you did not write yourself
 
 You may only submit code that you have the right to submit — see DCO points (a) to (c). This
-applies however the code was produced: written by hand, copied from elsewhere, or produced with
-the help of tools such as code generators or AI assistants. By signing off, you certify that you
+applies however the code was produced. By signing off, you certify that you
 have the right to submit all of it under Apache 2.0. If you are unsure where a piece of code
 comes from or what license it is under, do not include it — ask in the pull request instead.
 

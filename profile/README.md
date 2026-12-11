@@ -8,6 +8,11 @@
 <h3 align="center">Watch any line of a running program.<br>No redeploy. No restart.</h3>
 
 <p align="center">
+  <a href="https://github.com/uselupa/lupa/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/uselupa/lupa?style=flat-square&color=FF6B4A&label=release"></a>
+  <a href="https://github.com/uselupa/lupa/actions/workflows/cicd.yml"><img alt="CI/CD" src="https://img.shields.io/github/actions/workflow/status/uselupa/lupa/cicd.yml?branch=main&style=flat-square&label=CI%2FCD"></a>
+  <a href="https://github.com/uselupa/lupa/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/uselupa/lupa?style=flat-square&color=FFC857"></a>
+  <a href="https://github.com/uselupa/lupa/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/uselupa/lupa?style=flat-square&color=1C0F23"></a>
+  <br>
   <a href="https://github.com/uselupa/lupa/blob/main/LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-FF6B4A?style=flat-square"></a>
   <img alt="Any language" src="https://img.shields.io/badge/languages-Java%20%C2%B7%20Python%20%C2%B7%20more%20coming-1C0F23?style=flat-square">
   <img alt="Self-hosted" src="https://img.shields.io/badge/self--hosted-yes-FFC857?style=flat-square">
@@ -27,7 +32,7 @@ Remove the watch and the code is exactly as it was.
 - **Any language**: one language-neutral protocol; agents for Java (17+) and Python (3.12+) today, more on the way
 - **Self-hosted** server and web screen, for one machine or many
 
-<p align="center"><b><a href="https://github.com/uselupa/lupa">→ Get started with Lupa</a></b></p>
+<p align="center"><b><a href="https://github.com/uselupa/lupa">→ Get started with Lupa</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/uselupa/lupa/releases/latest">⬇ Download the latest release</a></b></p>
 
 ---
 

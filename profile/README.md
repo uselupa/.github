@@ -23,6 +23,12 @@ Remove the watch and the code is exactly as it was.
 - **Any language**: one language-neutral protocol; agents for Java (17+) and Python (3.12+) today, more on the way
 - **Self-hosted** server and web screen, for one machine or many
 
+<h3 align="center">The people who make Lupa</h3>
+<p align="center">
+  <a href="https://github.com/uselupa/lupa#contributors"><img alt="The people who have contributed to Lupa" src="https://raw.githubusercontent.com/uselupa/lupa/community/wall.svg"></a>
+</p>
+<p align="center">The empty place is yours. <a href="https://github.com/orgs/uselupa/projects/2">Pick something to work on</a> or <a href="https://codespaces.new/uselupa/lupa">try Lupa in your browser</a>.</p>
+
 <p align="center"><b><a href="https://github.com/uselupa/lupa">→ Get started with Lupa</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/uselupa/lupa/releases/latest">⬇ Download the latest release</a></b></p>
 
 <p align="center">

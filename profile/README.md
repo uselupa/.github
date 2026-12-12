@@ -19,7 +19,7 @@ Remove the watch and the code is exactly as it was.
 
 - **Watch a line** and see each run, step by step, with values next to the code
 - **Catch errors in a class**: the variables of every method an exception passes through
-- **Masking** of passwords, tokens and keys by default
+- **Masking you control**: list the names to hide once on the server, and every agent hides them before values leave the program
 - **Any language**: one language-neutral protocol; agents for Java (17+) and Python (3.12+) today, more on the way
 - **Self-hosted** server and web screen, for one machine or many
 

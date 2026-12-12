@@ -9,7 +9,7 @@ body:
         **Security problem?** Stop here and [report it privately](https://github.com/uselupa/lupa/security/advisories/new).
   - type: input
     id: version
-    attributes: {label: Lupa version, placeholder: "0.33.0"}
+    attributes: {label: Lupa version, placeholder: "0.39.0"}
     validations: {required: true}
   - type: dropdown
     id: part

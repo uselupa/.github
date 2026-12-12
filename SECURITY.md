@@ -102,7 +102,7 @@ If you are unsure whether something you plan to do is covered, ask us first in a
 
 ## 🎯 In scope
 
-- Values leaking past masking — passwords, tokens, keys, personal data
+- Values leaking past masking: a value shown although its name is on the Settings list or in `mask=`
 - Access to the agent or server without a valid key or token
 - A user seeing or changing another user's watches or apps without permission
 - A watch that crashes, hangs or changes the behaviour of the host program
@@ -119,9 +119,9 @@ issues or discussions where it makes sense.
   can, by design, see variable values in the programs they watch. Reports need to show access
   *beyond* what that key or account allows.
 - **Unsafe deployments against our guidance**, such as a server exposed to the internet
-  without a VPN or proxy, default or weak keys, or masking turned off on purpose.
-- **Values with names that masking does not know** unless the default masking rules should
-  clearly have caught them. Add your own names with `mask=`.
+  without a VPN or proxy, default or weak keys, or an empty masking list.
+- **Values with names that are not on the masking list.** The list starts empty by design; add names
+  on the server's Settings page or with `mask=`.
 - **Attacks that already need control of the host**, such as root access, the ability to
   change the program's code or JVM flags, or to read the process memory.
 - **Denial of service by volume**, such as flooding the server with requests or setting
@@ -153,7 +153,8 @@ report conditional on payment.
 
 - Keep the server on `127.0.0.1` (the default) or behind a VPN; do not expose it to the internet.
 - Use long, random agent keys and user tokens, one per person.
-- Add your own sensitive names to masking: `mask=iban:salary`.
+- Fill in the names to hide on the server's Settings page before you connect real traffic: the list
+  starts empty. Add names for one program with `mask=iban:salary`.
 - Remove watches when you are done — they expire, but cleaner is safer.
 
 ## ⚖️ No warranty

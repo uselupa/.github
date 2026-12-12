@@ -81,6 +81,7 @@ Run the ones that touch your change. CI runs them all on every pull request.
 
 - [`good first issue`](https://github.com/uselupa/lupa/labels/good%20first%20issue) — small, well-described, a mentor is around
 - [`help wanted`](https://github.com/uselupa/lupa/labels/help%20wanted) — bigger, and we would love a hand
+- The [roadmap](https://github.com/orgs/uselupa/projects/2) shows what is free to take (**Ready**) and who works on what.
 - Comment on the issue before you start, so two people do not build the same thing.
 
 ## 🛡 The three golden rules
@@ -105,7 +106,8 @@ Pull requests that risk one of these get extra review — that is care, not dist
 4. Update the docs when behaviour, options or output change.
 5. Run the checks that touch your change.
 6. Sign off every commit with `git commit -s` — see [Legal](#%EF%B8%8F-legal).
-7. Open the pull request and fill in the template.
+7. Open the pull request, fill in the template and write which issue it closes, for example
+   `Closes uselupa/lupa#40`. If nobody has the issue yet and you commented on it, it is assigned to you automatically.
 
 A maintainer replies within a few days. Small, focused pull requests are merged fastest.
 

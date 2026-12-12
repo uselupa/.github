@@ -11,10 +11,14 @@
 | I want to… | Go here |
 |---|---|
 | 💬 Ask a question or share an idea | [Discussions](https://github.com/uselupa/lupa/discussions) |
+| 💻 Chat with us | Slack: [uselupa.slack.com](https://uselupa.slack.com). New here? Ask for an invite in [Discussions](https://github.com/uselupa/lupa/discussions) |
 | 🐛 Report a bug | [New bug report](https://github.com/uselupa/lupa/issues/new?template=bug_report.yml) |
 | ✨ Request a feature | [New feature request](https://github.com/uselupa/lupa/issues/new?template=feature_request.yml) |
 | 🔒 Report a security problem | [Private report](https://github.com/uselupa/lupa/security/advisories/new) — never in public |
 | 🤝 Contribute | [Contributing guide](CONTRIBUTING.md) |
+
+Bugs and feature requests belong in GitHub issues, not only in Slack: that is where they are tracked
+and where others can find the answer.
 
 **Before you ask:** search [existing issues](https://github.com/uselupa/lupa/issues?q=is%3Aissue) —
 your answer may already be there. When you ask, include your Lupa version, Java or Python version,

@@ -25,6 +25,13 @@ Remove the watch and the code is exactly as it was.
 
 <p align="center"><b><a href="https://github.com/uselupa/lupa">→ Get started with Lupa</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/uselupa/lupa/releases/latest">⬇ Download the latest release</a></b></p>
 
+<p align="center">
+  <a href="https://github.com/uselupa/lupa/issues/new?template=bug_report.yml">🐛 Report a bug</a> &nbsp;·&nbsp;
+  <a href="https://github.com/uselupa/lupa/issues/new?template=feature_request.yml">✨ Request a feature</a> &nbsp;·&nbsp;
+  <a href="https://github.com/uselupa/lupa/discussions">💬 Ask a question</a> &nbsp;·&nbsp;
+  <a href="https://uselupa.slack.com">💻 Slack</a>
+</p>
+
 ---
 
 <p align="center"><sub>

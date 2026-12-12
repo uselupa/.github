@@ -3,6 +3,9 @@ contact_links:
   - name: 💬 Ask a question
     url: https://github.com/uselupa/lupa/discussions
     about: Questions, ideas and show-and-tell live in Discussions.
+  - name: 💻 Chat on Slack
+    url: https://uselupa.slack.com
+    about: Quick questions and conversation. New here? Ask for an invite in Discussions.
   - name: 🔒 Report a security vulnerability
     url: https://github.com/uselupa/lupa/security/advisories/new
     about: Please report security problems privately, never as public issues.

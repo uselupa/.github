@@ -29,7 +29,7 @@ Remove the watch and the code is exactly as it was.
   <a href="https://github.com/uselupa/lupa/issues/new?template=bug_report.yml">🐛 Report a bug</a> &nbsp;·&nbsp;
   <a href="https://github.com/uselupa/lupa/issues/new?template=feature_request.yml">✨ Request a feature</a> &nbsp;·&nbsp;
   <a href="https://github.com/uselupa/lupa/discussions">💬 Ask a question</a> &nbsp;·&nbsp;
-  <a href="https://uselupa.slack.com">💻 Slack</a>
+  <a href="https://join.slack.com/t/uselupa/shared_invite/zt-4kc141ph1-OQWnCgz~rBDsYgsae9HKsw">💻 Slack</a>
 </p>
 
 ---

@@ -11,7 +11,7 @@
 | I want to… | Go here |
 |---|---|
 | 💬 Ask a question or share an idea | [Discussions](https://github.com/uselupa/lupa/discussions) |
-| 💻 Chat with us | Slack: [uselupa.slack.com](https://uselupa.slack.com). New here? Ask for an invite in [Discussions](https://github.com/uselupa/lupa/discussions) |
+| 💻 Chat with us | [Join our Slack](https://join.slack.com/t/uselupa/shared_invite/zt-4kc141ph1-OQWnCgz~rBDsYgsae9HKsw) |
 | 🐛 Report a bug | [New bug report](https://github.com/uselupa/lupa/issues/new?template=bug_report.yml) |
 | ✨ Request a feature | [New feature request](https://github.com/uselupa/lupa/issues/new?template=feature_request.yml) |
 | 🔒 Report a security problem | [Private report](https://github.com/uselupa/lupa/security/advisories/new) — never in public |

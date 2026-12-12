@@ -35,7 +35,9 @@ Found a security problem? **Do not open an issue** — see [SECURITY.md](SECURIT
 You need **JDK 17+**, **Maven** and **Python 3.12+**.
 
 ```bash
+mkdir lupa-workspace && cd lupa-workspace
 git clone https://github.com/uselupa/lupa.git && cd lupa
+./scripts/workspace.sh    # clones the other Lupa repositories next to this one
 ./scripts/build.sh        # builds server, agent and demo into build/
 ./scripts/test.sh         # unit tests, Java and Python
 ```
@@ -45,16 +47,16 @@ Then run the demo from the README and set your first watch. If that works, you a
 <details>
 <summary><b>Repository map</b></summary>
 
-| Folder | What lives there |
+| Repository | What lives there |
 |---|---|
-| `agent-java/` | The Java agent: bytecode instrumentation, masking, the `lupa` CLI |
-| `python-agent/` | The Python agent (`lupa_agent`) |
-| `server/` | Server and web screen: users, apps, watches, source view |
-| `protocol/`, `protocol-java/` | The wire protocol between agents and server |
-| `spring-boot-starter/` | Drop-in starter for Spring Boot apps |
-| `intellij-plugin/` | IntelliJ IDEA plugin |
-| `examples/` | Demo apps and edge cases used by the checks |
-| `scripts/` | Build, test and end-to-end checks — the same ones CI runs |
+| [`lupa`](https://github.com/uselupa/lupa) | README, docs and `scripts/`: build, test and end-to-end checks, the same ones CI runs |
+| [`lupa-agent-java`](https://github.com/uselupa/lupa-agent-java) | The Java agent: bytecode instrumentation, masking, the `lupa` CLI |
+| [`lupa-agent-python`](https://github.com/uselupa/lupa-agent-python) | The Python agent (`lupa_agent`) |
+| [`lupa-server`](https://github.com/uselupa/lupa-server) | Server and web screen: users, apps, watches, source view |
+| [`lupa-protocol`](https://github.com/uselupa/lupa-protocol) | The wire protocol between agents and server |
+| [`lupa-spring-boot-starter`](https://github.com/uselupa/lupa-spring-boot-starter) | Drop-in starter for Spring Boot apps |
+| [`lupa-intellij-plugin`](https://github.com/uselupa/lupa-intellij-plugin) | IntelliJ IDEA plugin |
+| [`lupa-examples`](https://github.com/uselupa/lupa-examples) | Demo apps and edge cases used by the checks |
 
 </details>
 

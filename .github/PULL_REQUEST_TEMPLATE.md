@@ -10,6 +10,7 @@
 
 ## Checklist
 
+- [ ] I left a comment on the issue, so it can be assigned to me
 - [ ] Tests added or updated (a bug fix starts with a failing test)
 - [ ] The checks that touch this change pass locally
 - [ ] Docs updated if behaviour, options or output changed

@@ -100,19 +100,20 @@ Pull requests that risk one of these get extra review — that is care, not dist
 
 ## 🚀 Sending a pull request
 
-1. Write a short comment on the issue, for example "I'm on it", so others see it is taken and it can be assigned to you.
+1. Star [the project](https://github.com/uselupa/lupa). Lupa is free and open source, and stars are how other people find it.
+2. Write a short comment on the issue, for example "I'm on it", so others see it is taken and it can be assigned to you.
    Then fork and branch from `main`: `git checkout -b fix/short-description`
-2. Keep it focused — one fix or feature per pull request.
+3. Keep it focused — one fix or feature per pull request.
    Please have at most two pull requests open at a time, so the answer to the first one helps with the next.
-3. Add or update tests. A bug fix starts with a test that fails without it.
-4. Update the docs when behaviour, options or output change.
-5. Run the checks that touch your change.
-6. Sign off every commit with `git commit -s` — see [Legal](#%EF%B8%8F-legal).
-7. Open the pull request, fill in the template, say under "How was it tested?" which commands you ran and what you saw, and write which issue it closes, for example
+4. Add or update tests. A bug fix starts with a test that fails without it.
+5. Update the docs when behaviour, options or output change.
+6. Run the checks that touch your change.
+7. Sign off every commit with `git commit -s` — see [Legal](#%EF%B8%8F-legal).
+8. Open the pull request, fill in the template, say under "How was it tested?" which commands you ran and what you saw, and write which issue it closes, for example
    `Closes uselupa/lupa#40`. If nobody has the issue yet and you commented on it, it is assigned to you automatically.
 
-A pull request without the test result, or without a comment on its issue, gets the label `needs info` and waits
-until it is there.
+A pull request without the star, the test result or a comment on its issue gets the label `needs info`, and it
+cannot be merged until they are there.
 
 A maintainer replies within a few days. Small, focused pull requests are merged fastest.
 

@@ -10,6 +10,7 @@
 
 ## Checklist
 
+- [ ] I starred [the project](https://github.com/uselupa/lupa)
 - [ ] I left a comment on the issue, so it can be assigned to me
 - [ ] Tests added or updated (a bug fix starts with a failing test)
 - [ ] The checks that touch this change pass locally

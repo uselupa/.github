@@ -104,7 +104,6 @@ Pull requests that risk one of these get extra review — that is care, not dist
 2. Write a short comment on the issue, for example "I'm on it", so others see it is taken and it can be assigned to you.
    Then fork and branch from `main`: `git checkout -b fix/short-description`
 3. Keep it focused — one fix or feature per pull request.
-   Please have at most two pull requests open at a time, so the answer to the first one helps with the next.
 4. Add or update tests. A bug fix starts with a test that fails without it.
 5. Update the docs when behaviour, options or output change.
 6. Run the checks that touch your change.

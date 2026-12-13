@@ -81,7 +81,7 @@ Run the ones that touch your change. CI runs them all on every pull request.
 
 - [`good first issue`](https://github.com/uselupa/lupa/labels/good%20first%20issue) — small, well-described, a mentor is around
 - [`help wanted`](https://github.com/uselupa/lupa/labels/help%20wanted) — bigger, and we would love a hand
-- The [roadmap](https://github.com/orgs/uselupa/projects/2) shows what is free to take (**Ready**) and who works on what.
+- The [roadmap](https://github.com/orgs/uselupa/projects/2) shows what is free to take (**To do**) and who works on what.
 - Comment on the issue before you start, so two people do not build the same thing.
 
 ## 🛡 The three golden rules

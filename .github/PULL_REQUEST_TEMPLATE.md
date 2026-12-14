@@ -2,7 +2,7 @@
 
 ## What does this change?
 
-<!-- One or two sentences. Link the issue: "Fixes #123" -->
+<!-- One or two sentences. Link the issue: "Fixes uselupa/lupa#123" (the full name, because issues live in uselupa/lupa) -->
 
 ## Why?
 

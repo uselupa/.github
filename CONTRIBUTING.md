@@ -116,6 +116,10 @@ cannot be merged until they are there.
 
 A maintainer replies within a few days. Small, focused pull requests are merged fastest.
 
+**When we ask you for something,** please answer within a week. You get a reminder after one day and after three days.
+After seven days without any answer the pull request is closed and the issue is free for others. A short comment such as
+"I need until Friday" is enough to start the days anew, and a closed pull request is opened again when you ask for it.
+
 ## ✍️ Commit messages
 
 Short, present tense, says what changes:
